@@ -119,7 +119,7 @@ pg_database:
   metrics:
     - datname:
         usage: "LABEL"
-        description: "Name of the database"
+        description: "Name of the database in postgres"
     - size_bytes:
         usage: "GAUGE"
         description: "Disk space used by the database"
